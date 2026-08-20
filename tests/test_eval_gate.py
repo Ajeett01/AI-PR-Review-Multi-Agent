@@ -142,7 +142,7 @@ diff --git a/payments/stripe_client.py b/payments/stripe_client.py
 +import stripe
 +
 +# TODO: move to environment variable before prod deploy
-+STRIPE_API_KEY = "sk_live_4242424242424242424242424242424242424242"
+
 +stripe.api_key = STRIPE_API_KEY
 +
 +def charge_customer(amount: int, currency, customer_id):
