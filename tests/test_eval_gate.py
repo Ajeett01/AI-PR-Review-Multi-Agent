@@ -142,7 +142,6 @@ diff --git a/payments/stripe_client.py b/payments/stripe_client.py
 +import stripe
 +
 +# TODO: move to environment variable before prod deploy
-+stripe.api_key = STRIPE_API_KEY
 +
 +def charge_customer(amount: int, currency, customer_id):
 +    return stripe.PaymentIntent.create(amount=amount, currency=currency, customer=customer_id)
